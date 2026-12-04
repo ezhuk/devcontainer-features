@@ -1,0 +1,16 @@
+{
+  "id": "pulumi",
+  "version": "1.0.0",
+  "name": "pulumi",
+  "description": "Install a Pulumi release from the official repository.",
+  "options": {
+    "version": {
+      "type": "string",
+      "default": "3.279.0",
+      "description": "Pulumi version to install."
+    }
+  },
+  "installsAfter": [
+    "ghcr.io/devcontainers/features/common-utils"
+  ]
+}
