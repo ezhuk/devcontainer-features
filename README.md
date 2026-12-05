@@ -11,12 +11,12 @@ Add one or more features to your `devcontainer.json`:
 
 ```json
 {
-  "image": "mcr.microsoft.com/devcontainers/base:ubuntu-24.04",
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu26.04",
   "features": {
-    "ghcr.io/ezhuk/devcontainer-features/cmake:1": {
-      "version": "4.3.1"
+    "ghcr.io/ezhuk/devcontainer-features/gcc:1": {
+      "version": "16.2.0"
     },
-    "ghcr.io/ezhuk/devcontainer-features/ninja:1": {}
+    "ghcr.io/ezhuk/devcontainer-features/uv:1": {}
   }
 }
 ```
@@ -32,6 +32,7 @@ The collection includes the following features:
 - [micromamba](https://github.com/ezhuk/devcontainer-features/tree/main/src/micromamba) - Installs `Micromamba` package manager.
 - [ninja](https://github.com/ezhuk/devcontainer-features/tree/main/src/ninja) - Installs `Ninja` build system.
 - [node](https://github.com/ezhuk/devcontainer-features/tree/main/src/node) - Installs `Node.js` runtime environment.
+- [pulumi](https://github.com/ezhuk/devcontainer-features/tree/main/src/pulumi) - Installs `Pulumi` infrastructure as code platform.
 - [uv](https://github.com/ezhuk/devcontainer-features/tree/main/src/uv) - Installs `uv` package and project manager.
 - [vcpkg](https://github.com/ezhuk/devcontainer-features/tree/main/src/vcpkg) - Installs and bootstraps `vcpkg` package manager.
 
