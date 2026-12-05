@@ -1,0 +1,16 @@
+{
+  "id": "aws-cli",
+  "version": "1.0.0",
+  "name": "AWS CLI",
+  "description": "Install an AWS CLI release from the official distribution site.",
+  "options": {
+    "version": {
+      "type": "string",
+      "default": "2.43.3",
+      "description": "AWS CLI version to install."
+    }
+  },
+  "installsAfter": [
+    "ghcr.io/devcontainers/features/common-utils"
+  ]
+}
