@@ -25,6 +25,7 @@ Add one or more features to your `devcontainer.json`:
 
 The collection includes the following features:
 
+- [aws-cli](https://github.com/ezhuk/devcontainer-features/tree/main/src/aws-cli) - Installs `AWS CLI` command-line interface.
 - [bazel](https://github.com/ezhuk/devcontainer-features/tree/main/src/bazel) - Installs `Bazel` build system.
 - [cmake](https://github.com/ezhuk/devcontainer-features/tree/main/src/cmake) - Installs `CMake` build system.
 - [gcc](https://github.com/ezhuk/devcontainer-features/tree/main/src/gcc) - Installs `GCC` compiler collection.
