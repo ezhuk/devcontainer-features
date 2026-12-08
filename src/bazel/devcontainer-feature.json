@@ -1,12 +1,12 @@
 {
   "id": "bazel",
-  "version": "1.0.4",
+  "version": "1.0.5",
   "name": "Bazel",
   "description": "Install a Bazelisk release from the official repository.",
   "options": {
     "version": {
       "type": "string",
-      "default": "1.30.0",
+      "default": "1.31.0",
       "description": "Bazelisk version to install."
     }
   },

@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -e
 
-VERSION="${VERSION:-1.30.0}"
+VERSION="${VERSION:-1.31.0}"
 BUILDIFIER="${BUILDIFIER:-10.2.0}"
 ROOT="${ROOT:-/usr/local/bin}"
 
