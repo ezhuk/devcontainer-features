@@ -34,6 +34,7 @@ The collection includes the following features:
 - [ninja](https://github.com/ezhuk/devcontainer-features/tree/main/src/ninja) - Installs `Ninja` build system.
 - [node](https://github.com/ezhuk/devcontainer-features/tree/main/src/node) - Installs `Node.js` runtime environment.
 - [pulumi](https://github.com/ezhuk/devcontainer-features/tree/main/src/pulumi) - Installs `Pulumi` infrastructure as code platform.
+- [rust](https://github.com/ezhuk/devcontainer-features/tree/main/src/rust) - Installs `Rust` programming language toolchain.
 - [uv](https://github.com/ezhuk/devcontainer-features/tree/main/src/uv) - Installs `uv` package and project manager.
 - [vcpkg](https://github.com/ezhuk/devcontainer-features/tree/main/src/vcpkg) - Installs and bootstraps `vcpkg` package manager.
 
