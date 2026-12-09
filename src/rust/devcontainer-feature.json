@@ -1,0 +1,21 @@
+{
+  "id": "rust",
+  "version": "1.0.0",
+  "name": "Rust",
+  "description": "Install a Rust release from the official distribution site.",
+  "options": {
+    "version": {
+      "type": "string",
+      "default": "1.100.1",
+      "description": "Rust version to install."
+    }
+  },
+  "containerEnv": {
+    "CARGO_HOME": "/opt/cargo",
+    "RUSTUP_HOME": "/opt/rustup",
+    "PATH": "/opt/cargo/bin:${PATH}"
+  },
+  "installsAfter": [
+    "ghcr.io/devcontainers/features/common-utils"
+  ]
+}
