@@ -1,8 +1,8 @@
 #!/usr/bin/env bash
 set -e
 
-VERSION="${VERSION:-0.13.1}"
-PYTHON="${PYTHON:-3.12}"
+VERSION="${VERSION:-0.13.14}"
+PYTHON="${PYTHON:-3.13}"
 
 apt-get update
 apt-get install -y --no-install-recommends curl ca-certificates
