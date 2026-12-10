@@ -25,18 +25,18 @@ Add one or more features to your `devcontainer.json`:
 
 The collection includes the following features:
 
-- [aws-cli](https://github.com/ezhuk/devcontainer-features/tree/main/src/aws-cli) - Installs `AWS CLI` command-line interface.
-- [bazel](https://github.com/ezhuk/devcontainer-features/tree/main/src/bazel) - Installs `Bazel` build system.
-- [cmake](https://github.com/ezhuk/devcontainer-features/tree/main/src/cmake) - Installs `CMake` build system.
-- [gcc](https://github.com/ezhuk/devcontainer-features/tree/main/src/gcc) - Installs `GCC` compiler collection.
-- [llvm](https://github.com/ezhuk/devcontainer-features/tree/main/src/llvm) - Installs `LLVM` compiler ifrastructure.
-- [micromamba](https://github.com/ezhuk/devcontainer-features/tree/main/src/micromamba) - Installs `Micromamba` package manager.
-- [ninja](https://github.com/ezhuk/devcontainer-features/tree/main/src/ninja) - Installs `Ninja` build system.
-- [node](https://github.com/ezhuk/devcontainer-features/tree/main/src/node) - Installs `Node.js` runtime environment.
-- [pulumi](https://github.com/ezhuk/devcontainer-features/tree/main/src/pulumi) - Installs `Pulumi` infrastructure as code platform.
-- [rust](https://github.com/ezhuk/devcontainer-features/tree/main/src/rust) - Installs `Rust` programming language toolchain.
-- [uv](https://github.com/ezhuk/devcontainer-features/tree/main/src/uv) - Installs `uv` package and project manager.
-- [vcpkg](https://github.com/ezhuk/devcontainer-features/tree/main/src/vcpkg) - Installs and bootstraps `vcpkg` package manager.
+- [aws-cli](https://github.com/ezhuk/devcontainer-features/tree/main/src/aws-cli) - Installs the `AWS CLI` command-line interface.
+- [bazel](https://github.com/ezhuk/devcontainer-features/tree/main/src/bazel) - Installs the `Bazel` build system.
+- [cmake](https://github.com/ezhuk/devcontainer-features/tree/main/src/cmake) - Installs the `CMake` build system.
+- [gcc](https://github.com/ezhuk/devcontainer-features/tree/main/src/gcc) - Installs the `GCC` compiler collection.
+- [llvm](https://github.com/ezhuk/devcontainer-features/tree/main/src/llvm) - Installs the `LLVM` compiler infrastructure.
+- [micromamba](https://github.com/ezhuk/devcontainer-features/tree/main/src/micromamba) - Installs the `Micromamba` package manager.
+- [ninja](https://github.com/ezhuk/devcontainer-features/tree/main/src/ninja) - Installs the `Ninja` build system.
+- [node](https://github.com/ezhuk/devcontainer-features/tree/main/src/node) - Installs the `Node.js` runtime environment.
+- [pulumi](https://github.com/ezhuk/devcontainer-features/tree/main/src/pulumi) - Installs the `Pulumi` infrastructure as code platform.
+- [rust](https://github.com/ezhuk/devcontainer-features/tree/main/src/rust) - Installs the `Rust` programming language toolchain.
+- [uv](https://github.com/ezhuk/devcontainer-features/tree/main/src/uv) - Installs the `uv` package and project manager.
+- [vcpkg](https://github.com/ezhuk/devcontainer-features/tree/main/src/vcpkg) - Installs and bootstraps the `vcpkg` package manager.
 
 ## License
 
