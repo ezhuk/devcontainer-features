@@ -1,12 +1,12 @@
 {
   "id": "llvm",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "name": "LLVM",
   "description": "Install an LLVM release from the official repository.",
   "options": {
     "version": {
       "type": "string",
-      "default": "23.1.5",
+      "default": "23.1.7",
       "description": "LLVM version to install."
     }
   },
