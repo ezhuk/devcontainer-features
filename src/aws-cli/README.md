@@ -7,7 +7,7 @@ Installs an [AWS CLI](https://github.com/aws/aws-cli) release from the official 
 ```json
 "features": {
   "ghcr.io/ezhuk/devcontainer-features/aws-cli:1": {
-    "version": "2.43.3"
+    "version": "2.44.5"
   }
 }
 ```
@@ -16,4 +16,4 @@ Installs an [AWS CLI](https://github.com/aws/aws-cli) release from the official 
 
 | Option   | Type   | Default | Description                |
 |----------|--------|---------|----------------------------|
-| version  | string | 2.43.3  | AWS CLI version to install |
+| version  | string | 2.44.5  | AWS CLI version to install |

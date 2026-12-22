@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -e
 
-VERSION="${VERSION:-2.43.3}"
+VERSION="${VERSION:-2.44.5}"
 ROOT="${ROOT:-/usr/local/bin}"
 
 apt-get update
